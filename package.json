@@ -1,0 +1,21 @@
+{
+  "name": "gangnam-bingsu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cinematic restaurant website for Gangnam BingSu in Bang Bo, Thailand.",
+  "type": "module",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.mjs src",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs dist",
+    "check": "node --check src/app.js && node --check scripts/build.mjs && node --check scripts/serve.mjs",
+    "format": "prettier --write src scripts package.json README.md .prettierrc.json",
+    "format:check": "prettier --check src scripts package.json README.md .prettierrc.json"
+  },
+  "devDependencies": {
+    "prettier": "3.4.2"
+  }
+}
